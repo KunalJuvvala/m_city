@@ -6,13 +6,13 @@ import Footer from "./Components/Header_footer/footer";
 import Home from "./Components/Home";
 import Signin from "./Components/Signin";
 
-const Routess = () => {
+const Routess = (props) => {
   return (
     <BrowserRouter>
       <Header />
       <Routes>
-        <Route path="/sign_in" element={<Signin />} />
-        <Route path="/" element={<Home />} />
+        <Route path="/sign_in" exact element={<Signin />} />
+        <Route path="/" exact element={<Home />} />
       </Routes>
       <Footer />
     </BrowserRouter>
